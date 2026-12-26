@@ -6,7 +6,8 @@
     <string name="deer">Deer.social</string>
     <string name="deer_ayla">Deer Social Ayla</string>
     <string name="witchsky">Witchsky</string>
+    <string name="blacksky">Blacksky</string>
+    <string name="pdsls">PDSls</string>
 
     <string name="open_link">Bluesky Link</string>
-    <string name="pdsls">PDSls</string>
 </resources>

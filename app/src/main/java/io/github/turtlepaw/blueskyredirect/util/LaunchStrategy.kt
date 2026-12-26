@@ -82,6 +82,17 @@ data object Witchsky : BlueskyClientLaunchStrategy(
 )
 
 @Keep
+data object Blacksky : BlueskyClientLaunchStrategy(
+    "BLACKSKY_APP",
+    R.string.blacksky,
+    "https://github.com/blacksky-algorithms/blacksky.community",
+    LaunchIntentCreator.ComponentIntentCreator.ViewIntentCreator(
+        pkg = "community.blacksky.app",
+        component = "community.blacksky.app.MainActivity",
+    ),
+)
+
+@Keep
 data object Pdsls : BlueskyClientLaunchStrategy(
     "PDSLS",
     R.string.pdsls,
